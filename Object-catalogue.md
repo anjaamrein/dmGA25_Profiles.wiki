@@ -1,6 +1,5 @@
-Objektkatalog des Paketes UML\_DM\_GA25\_Profiles\_V1
-A {text-decoration: none }TD{border-bottom: solid black; border-bottom-width: 1px}
-
+# Objektkatalog des Paketes UML\_DM\_GA25\_Profiles\_V1
+---
 
 # 1 UML\_DM\_GA25\_Profiles\_V1
 
@@ -20,8 +19,6 @@ A {text-decoration: none }TD{border-bottom: solid black; border-bottom-width: 1p
 
 * [DM\_GA25\_Profiles\_V1](#4_DM_GA25_Profiles_V1)
 
-
----
 
 # 3 GA25\_ProfilesCatalogues\_V1.ili
 
